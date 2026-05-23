@@ -1,0 +1,15 @@
+[
+  "tests/test_quantisation.py::TestDynamicQuantisation::test_output_numerically_close_to_fp32",
+  "tests/test_quantisation.py::TestDynamicQuantisation::test_output_shape_preserved",
+  "tests/test_quantisation.py::TestDynamicQuantisation::test_quantised_model_runs_forward",
+  "tests/test_quantisation.py::TestDynamicQuantisation::test_quantised_model_smaller_than_fp32",
+  "tests/test_quantisation.py::TestPyTorchQuantisation::test_all_zeros_input",
+  "tests/test_quantisation.py::TestPyTorchQuantisation::test_dequantisation_close_to_original",
+  "tests/test_quantisation.py::TestPyTorchQuantisation::test_large_tensor",
+  "tests/test_quantisation.py::TestPyTorchQuantisation::test_output_dtype_is_int8",
+  "tests/test_quantisation.py::TestPyTorchQuantisation::test_output_shape_matches_input",
+  "tests/test_quantisation.py::TestPyTorchQuantisation::test_scale_is_positive",
+  "tests/test_quantisation.py::TestPyTorchQuantisation::test_scale_maps_max_to_127",
+  "tests/test_quantisation.py::TestPyTorchQuantisation::test_single_element_tensor",
+  "tests/test_quantisation.py::TestPyTorchQuantisation::test_values_within_int8_range"
+]
